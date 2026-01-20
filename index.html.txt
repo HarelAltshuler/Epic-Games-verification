@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>מערכת התחברות</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="login-container" id="loginBox">
+    <h1>התחברות למערכת</h1>
+
+    <input type="email" id="email" placeholder="הכנס אימייל">
+    <input type="password" id="password" placeholder="הכנס סיסמה">
+
+    <button onclick="login()">התחבר</button>
+    <p id="message"></p>
+  </div>
+
+  <div class="site-container hidden" id="siteBox">
+    <h1>✅ ברוך הבא לאתר</h1>
+    <p>אם אתה רואה את זה — ההתחברות הצליחה.</p>
+    <button onclick="logout()">התנתק</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+

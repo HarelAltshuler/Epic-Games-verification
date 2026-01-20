@@ -1,0 +1,25 @@
+// משתמש לדוגמה (פרויקט לימודי בלבד)
+const demoUser = {
+  email: "test@gmail.com",
+  password: "1234"
+};
+
+function login() {
+  const emailInput = document.getElementById("email").value;
+  const passwordInput = document.getElementById("password").value;
+  const message = document.getElementById("message");
+
+  if (emailInput === demoUser.email && passwordInput === demoUser.password) {
+    document.getElementById("loginBox").classList.add("hidden");
+    document.getElementById("siteBox").classList.remove("hidden");
+  } else {
+    message.textContent = "❌ אימייל או סיסמה שגויים";
+    message.style.color = "salmon";
+  }
+}
+
+function logout() {
+  document.getElementById("siteBox").classList.add("hidden");
+  document.getElementById("loginBox").classList.remove("hidden");
+  document.getElementById("message").textContent = "";
+}
